@@ -1,3 +1,43 @@
-Welcome to the rose wiki!
+Rose is a clean and minimal browser, built on top of WebKit2 and GTK4. We made this
+browser because the previous webkit & GTK based thing was surf, which still to this
+day uses GTK3 + and the old webkit, which is terribly slow on Linux machines.
 
-Rose is a clean and minimal browser, built on top of WebKit2 and Gtk4.
+- [Use](#Build--use)
+- [Features](#Features)
+- [Images](#Images)
+- [FAQ](#Images)
+- [Contact](#Contact)
+
+## Build & use
+
+Compile & install the web browser using:
+```
+$ make && sudo make install
+```
+
+Then, you can just run the browser using the terminal:
+```
+$ rose https://google.com
+```
+
+In order to configure the *default homepage* and *keybindings*, you can edit the `config.h` file,
+and then recompile it. Don't worry, a hot-reload editable config file is coming soon. 
+
+## Features
+- CLI support
+- Tabs 
+
+## Images
+<img width="50%" src="https://github.com/mini-rose/rose/blob/master/screenshots/homepage.png?raw=true">
+<img width="50%" src="https://github.com/mini-rose/rose/blob/master/screenshots/youtube.png?raw=true">
+
+## FAQ
+Q: _Are tabs here yet?_
+A: Yes.
+
+Q: _I don't want to edit C code to configure the browser. Is there any other way?_
+A: Hot-reloaded config files are coming soon.
+
+
+## Contact
+- Send a mail to: <contact@fenze.dev>
