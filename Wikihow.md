@@ -20,7 +20,7 @@ Then, you can just run the browser using the terminal:
 $ rose https://google.com
 ```
 
-In order to configure the *default homepage* and *keybindings*, you can edit the `config.h` file,
+In order to configure the **default homepage** and **keybindings**, you can edit the `config.h` file,
 and then recompile it. Don't worry, a hot-reload editable config file is coming soon. 
 
 ## Features
