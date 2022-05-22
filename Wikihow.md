@@ -28,8 +28,8 @@ and then recompile it. Don't worry, a hot-reload editable config file is coming 
 - Tabs 
 
 ## Images
-<img width="50%" src="https://github.com/mini-rose/rose/blob/master/screenshots/homepage.png?raw=true">
-<img width="50%" src="https://github.com/mini-rose/rose/blob/master/screenshots/youtube.png?raw=true">
+<img width="50%" src="https://github.com/mini-rose/rose/blob/master/.github/screenshots/homepage.png?raw=true">
+<img width="50%" src="https://github.com/mini-rose/rose/blob/master/.github/screenshots/youtube.png?raw=true">
 
 ## FAQ
 Q: _Are tabs here yet?_
@@ -38,6 +38,8 @@ A: Yes.
 Q: _I don't want to edit C code to configure the browser. Is there any other way?_
 A: Hot-reloaded config files are coming soon.
 
+Q: _How is this different from xyz browser?_
+A: New webkit and gtk for most of the time.
 
 ## Contact
 - Send a mail to: <contact@fenze.dev>
