@@ -8,6 +8,9 @@ day uses GTK3 + and the old webkit, which is terribly slow on Linux machines.
 - [FAQ](#Images)
 - [Contact](#Contact)
 
+## Packages
+AUR: `yay -S rose-browser`
+
 ## Build & use
 
 Compile & install the web browser using:
