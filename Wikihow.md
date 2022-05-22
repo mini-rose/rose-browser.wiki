@@ -32,13 +32,13 @@ and then recompile it. Don't worry, a hot-reload editable config file is coming 
 <img width="50%" src="https://github.com/mini-rose/rose/blob/master/.github/screenshots/youtube.png?raw=true">
 
 ## FAQ
-Q: _Are tabs here yet?_
+Q: _Are tabs here yet?_ <br>
 A: Yes.
 
-Q: _I don't want to edit C code to configure the browser. Is there any other way?_
+Q: _I don't want to edit C code to configure the browser. Is there any other way?_ <br>
 A: Hot-reloaded config files are coming soon.
 
-Q: _How is this different from xyz browser?_
+Q: _How is this different from xyz browser?_ <br>
 A: New webkit and gtk for most of the time.
 
 ## Contact
