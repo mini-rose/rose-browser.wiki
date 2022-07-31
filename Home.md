@@ -26,13 +26,13 @@ $ rose https://google.com
 In order to configure the **default homepage** and **keybindings**, you can edit the `config.h` file,
 and then recompile it. Don't worry, a hot-reload editable config file is coming soon. 
 
+## Additional features
+ * video: gst-libav, gst-plugins-good
+ * download: aria2c
+
 ## Features
 - CLI support
 - Tabs 
-
-## Images
-<img width="50%" src="https://github.com/mini-rose/rose/blob/master/.github/screenshots/homepage.png?raw=true">
-<img width="50%" src="https://github.com/mini-rose/rose/blob/master/.github/screenshots/youtube.png?raw=true">
 
 ## FAQ
 Q: _Are tabs here yet?_ <br>
