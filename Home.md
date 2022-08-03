@@ -28,7 +28,6 @@ and then recompile it. Don't worry, a hot-reload editable config file is coming 
 
 ## Additional features
  * video: gst-libav, gst-plugins-good
- * download: aria2c
 
 ## Features
 - CLI support
