@@ -8,6 +8,12 @@ day uses GTK3 + and the old webkit, which is terribly slow on Linux machines.
 - [FAQ](#Images)
 - [Contact](#Contact)
 
+## Dependencies
+- gtk4
+- webkit2gtk-5.0
+- curl
+- make
+
 ## Packages
 AUR: `yay -S rose-browser`
 
