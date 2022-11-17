@@ -1,7 +1,3 @@
-Rose is a clean and minimal browser, built on top of WebKit2 and GTK4. We made this
-browser because the previous webkit & GTK based thing was surf, which still to this
-day uses GTK3 + and the old webkit, which is terribly slow on Linux machines.
-
 - [Use](#Build--use)
 - [Features](#Features)
 - [Images](#Images)
@@ -9,19 +5,14 @@ day uses GTK3 + and the old webkit, which is terribly slow on Linux machines.
 - [Contact](#Contact)
 
 ## Dependencies
-- gtk4
-- webkit2gtk-5.0
-- curl
-- make
-
-## Packages
-AUR: `yay -S rose-browser`
+- gtk3
+- webkit2gtk
 
 ## Build & use
 
 Compile & install the web browser using:
 ```
-$ make && sudo make install
+$ <sudo/doas> ./install.sh
 ```
 
 Then, you can just run the browser using the terminal:
@@ -44,10 +35,7 @@ Q: _Are tabs here yet?_ <br>
 A: Yes.
 
 Q: _I don't want to edit C code to configure the browser. Is there any other way?_ <br>
-A: Hot-reloaded config files are coming soon.
-
-Q: _How is this different from xyz browser?_ <br>
-A: New webkit and gtk for most of the time.
+A: Hot-reloaded config files are coming 
 
 ## Contact
 - Send a mail to: <contact@fenze.dev>
