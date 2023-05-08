@@ -45,3 +45,17 @@ rose.keymap.set("c-equal", rose.webview.zoomin)
 
 -- Delete keymap
 rose.keymap.del("c-equal")
+```
+
+## Window
+```lua
+
+-- Toggle fullscreen
+rose.window.toggle.fullscreen()
+
+-- Toggle minimize
+rose.window.toggle.minimize()
+
+-- Toggle maximize
+rose.window.toggle.maximize()
+```
