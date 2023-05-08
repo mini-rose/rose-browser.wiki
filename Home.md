@@ -10,26 +10,3 @@ The Lua C API provides a set of functions for manipulating Lua values, including
 In addition to the basic Lua C API, Lua provides a set of libraries that can be loaded into the Lua state to provide additional functionality, such as string manipulation, regular expressions, and networking.
 
 Overall, the Lua C API provides a powerful and flexible way to integrate Lua scripting into a web browser, allowing you to implement custom behavior and interactivity in your web pages.
-
-# Configuring rose
-
-Configuration files works like in a neovim. Rose loads `~/.config/rose/init.lua` file.
-
-## Example configuration
-```lua
-rose.startpage = "https://duckduckgo.com"
-
-rose.settings = {
-    startpage = "https://duckduckgo.com",
-    darkmode = true,
-    animations = true
-}
-
-rose.webview = {
-     gestures = true,
-     webgl = true,
-     allow_file_access_from_urls = true,
-     developer_extras = true,
-     smooth_scrolling
-}
-```
