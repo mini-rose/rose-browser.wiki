@@ -1,6 +1,4 @@
-Configuration files works like modules.
-
-The main module is `~/.config/rose/init.lua`
+The main config file is `~/.config/rose/init.lua`
 
 # Options
 In rose you can configure anything you want, 
