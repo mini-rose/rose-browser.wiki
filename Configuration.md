@@ -16,7 +16,7 @@ rose.window = {
     height = 720,
     width = 1280
 }
-``
+```
 
 ## Application
 ```lua
