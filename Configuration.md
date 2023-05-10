@@ -39,5 +39,5 @@ rose.webkit.settings = {
 
 ## Keymaps
 ```lua
-rose.keymap.set("c-r", rose.webkit.reload)
+rose.keymap.set("c-r", rose.webview.reload)
 ```
