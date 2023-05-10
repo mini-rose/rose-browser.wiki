@@ -40,4 +40,6 @@ rose.webkit.settings = {
 ## Keymaps
 ```lua
 rose.keymap.set("c-r", rose.webview.reload)
+rose.keymap.set("c-equal", rose.webview.zoomin)
+rose.keymap.set("c-minus", rose.webview.zoomout)
 ```
