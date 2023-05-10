@@ -10,19 +10,13 @@ we are working to implement all possible things.
 rose.startpage = "https://duckduckgo.com"
 ```
 
-## Window
-```lua
-rose.window = {
-    height = 720,
-    width = 1280
-}
-```
-
 ## Application
 ```lua
 rose.settings = {
    darkmode = true,
-   animations = true
+   animations = true,
+   height = 720,
+   width = 1280
 }
 ```
 
