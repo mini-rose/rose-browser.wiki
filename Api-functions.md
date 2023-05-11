@@ -58,4 +58,10 @@ rose.window.toggle.minimize()
 
 -- Toggle maximize
 rose.window.toggle.maximize()
+
+-- Vertical split
+rose.window.vsplit()
+
+-- Horizontal split
+rose.window.hsplit()
 ```
