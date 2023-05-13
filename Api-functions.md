@@ -1,3 +1,18 @@
+## Tabs
+```lua
+-- Open new tab
+rose.tab.new()
+
+-- Close current tab
+rose.tab.close()
+
+-- Show next tab
+rose.tab.next()
+
+-- Show previous tab
+rose.tab.prev()
+```
+
 ## Webview
 ```lua
 -- Reload current tab
