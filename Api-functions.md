@@ -35,6 +35,9 @@ rose.webview.zoomin()
 
 -- Zoom-out
 rose.webview.zoomout()
+
+-- Search prompt
+rose.webview.search()
 ```
 
 ## Keymaps
