@@ -64,4 +64,7 @@ rose.window.vsplit()
 
 -- Horizontal split
 rose.window.hsplit()
+
+-- Close split
+rose.window.split_close()
 ```
