@@ -15,29 +15,68 @@ rose.tab.prev()
 
 ## Webview
 ```lua
--- Reload current tab
+-- Open
+rose.webview.open()
+
+-- Reload
 rose.webview.reload()
 
--- Force reload current tab (without cache)
+-- Force Reload
 rose.webview.force_reload()
 
--- Go back
-rose.webview.back()
+-- Go Back
+rose.webview.goback()
 
--- Go forward
-rose.webview.forward()
+-- Go Forward
+rose.webview.goforward()
 
--- Open url (https://|file://)
-rose.webview.open("https://github.com")
-
--- Zoom-in
-rose.webview.zoomin()
-
--- Zoom-out
+-- Zoom Out
 rose.webview.zoomout()
 
--- Search prompt
-rose.webview.search()
+-- Zoom In
+rose.webview.zoomin()
+
+-- Load URI
+rose.webview.load_uri()
+
+-- Zoom Reset
+rose.webview.zoom_reset()
+
+-- Scroll to Bottom
+rose.webview.scroll_to_bottom()
+
+-- Scroll to Top
+rose.webview.scroll_to_top()
+
+-- Scroll Down
+rose.webview.scroll_down()
+
+-- Scroll Up
+rose.webview.scroll_up()
+
+-- Scroll Left
+rose.webview.scroll_left()
+
+-- Scroll Right
+rose.webview.scroll_right()
+
+-- Scroll Page Down
+rose.webview.scroll_page_down()
+
+-- Scroll Page Up
+rose.webview.scroll_page_up()
+
+-- Scroll Page Left
+rose.webview.scroll_page_left()
+
+-- Scroll Page Right
+rose.webview.scroll_page_right()
+
+-- Evaluate JavaScript
+rose.webview.evaluate_javascript()
+
+-- Run JavaScript
+rose.webview.run_javascript()
 ```
 
 ## Keymaps
